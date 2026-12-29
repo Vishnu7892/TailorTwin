@@ -1,7 +1,13 @@
-
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
 
     <application
         android:allowBackup="true"
@@ -11,39 +17,188 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.TailorTwin">
+        android:theme="@style/Theme.TailorTwin"
+        android:usesCleartextTraffic="true">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
 
         <activity
-            android:name=".PatternResultActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".MeasurementActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".HomeActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".RegisterActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".LoginActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".MainActivity"
+            android:name=".ui.auth.SplashActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
-
+            android:theme="@style/Theme.TailorTwin.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-
         </activity>
+
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.dashboard.DashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.dashboard.TailorStudioDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.dashboard.CustomerDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.PaymentsLedgerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.CalendarAppointmentsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.InventoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.DesignLibraryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.StaffManagementActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.ReportsAnalyticsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.NotificationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.studio.StudioProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.customer.CustomerListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.AddEditCustomerActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.customer.CustomerDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.measurement.MeasurementFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.measurement.CameraScanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.measurement.MeasurementHistoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.order.CreateOrderActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.order.OrderListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.order.OrderDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.order.OrderTrackingActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.pattern.PatternStudioActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.common.PdfViewerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.marketplace.GarmentCategoriesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.marketplace.FindTailorsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.marketplace.CreateMarketplaceOrderActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.marketplace.OrderChatActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.marketplace.ConversationsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.customer.CustomerProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.marketplace.MyPdfsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.marketplace.PaymentCheckoutActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.admin.AdminDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.measurement.MeasurementResultActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <service
+            android:name=".util.TailorTwinMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
 
     </application>
 

@@ -1,3 +1,54 @@
 <resources>
     <string name="app_name">TailorTwin</string>
+    <string name="app_tagline">Precision Tailoring &amp; Studio Management</string>
+
+    <!-- General -->
+    <string name="login">Log In</string>
+    <string name="register">Create Account</string>
+    <string name="logout">Log Out</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="submit">Submit</string>
+    <string name="loading">Loading, please wait…</string>
+    <string name="retry">Retry</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Welcome Back</string>
+    <string name="auth_login_subtitle">Sign in to manage customers, measurements, and orders</string>
+    <string name="auth_register_title">Create Account</string>
+    <string name="auth_register_subtitle">Set up your TailorTwin studio or customer account</string>
+    <string name="auth_email_hint">Email Address</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_confirm_password_hint">Confirm Password</string>
+    <string name="auth_full_name_hint">Full Name</string>
+    <string name="auth_phone_hint">Phone Number (10 digits)</string>
+    <string name="auth_forgot_password">Forgot Password?</string>
+    <string name="auth_forgot_password_desc">Enter your registered email to receive a password reset link.</string>
+    <string name="auth_no_account">Don\'t have an account? Sign Up</string>
+    <string name="auth_already_have_account">Already have an account? Sign In</string>
+    <string name="auth_reset_link_sent">Password reset email sent. Please check your inbox.</string>
+
+    <!-- Validation -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_password_too_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_do_not_match">Passwords do not match</string>
+    <string name="error_invalid_phone">Please enter a valid 10-digit phone number</string>
+    <string name="error_invalid_number">Enter a valid positive number</string>
+    <string name="error_firebase_not_configured">Firebase is not configured yet. Add app/google-services.json from Viste-App in Firebase Console, then rebuild.</string>
+
+    <!-- Navigation & Titles -->
+    <string name="title_dashboard">TailorTwin Studio</string>
+    <string name="title_customers">Customers</string>
+    <string name="title_add_customer">Add Customer</string>
+    <string name="title_edit_customer">Edit Customer</string>
+    <string name="title_customer_detail">Customer Profile</string>
+    <string name="title_measurements">Body Measurements</string>
+    <string name="title_measurement_history">Measurement History</string>
+    <string name="title_create_order">New Tailoring Order</string>
+    <string name="title_orders">Orders &amp; Delivery</string>
+    <string name="title_order_detail">Order Details</string>
+    <string name="title_pattern_studio">Pattern &amp; Fabric Studio</string>
 </resources>

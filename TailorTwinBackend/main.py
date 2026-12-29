@@ -9,7 +9,10 @@ from routes.measurements import router as measurements_router
 from routes.patterns import router as patterns_router
 from routes.fabric import router as fabric_router
 from routes.pdf import router as pdf_router
-from routes.pdf import router as pdf_router
+from routes.studio import router as studio_router
+from routes.payments import router as payments_router
+from routes.ai_measurements import router as ai_measurements_router
+from routes.notifications import router as notifications_router
 app = FastAPI(
     title="TailorTwin Backend",
     description="Backend for TailorTwin Custom Clothing Application",
@@ -19,7 +22,10 @@ app.include_router(measurements_router)
 app.include_router(patterns_router)
 app.include_router(fabric_router)
 app.include_router(pdf_router)
-app.include_router(pdf_router)
+app.include_router(studio_router)
+app.include_router(payments_router)
+app.include_router(ai_measurements_router)
+app.include_router(notifications_router)
 # Firebase Connection
 
 from firebase_config import db

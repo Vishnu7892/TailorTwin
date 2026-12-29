@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "608577314745",
+    "project_id": "viste-app-d0bd0",
+    "storage_bucket": "viste-app-d0bd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608577314745:android:c94306b46235c25800a068",
+        "android_client_info": {
+          "package_name": "com.tailortwins.viste"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzMGDo-BIdgrmuaufDUglwR7NLxTb0a-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

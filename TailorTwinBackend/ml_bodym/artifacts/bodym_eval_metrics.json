@@ -1,0 +1,488 @@
+{
+  "model_version": "bodym-ridge-hgb-v1",
+  "license": "CC BY-NC 4.0 (Amazon BodyM Non-Commercial)",
+  "targets": [
+    "height",
+    "shoulder-breadth",
+    "chest",
+    "waist",
+    "hip",
+    "arm-length",
+    "bicep",
+    "forearm",
+    "wrist",
+    "thigh",
+    "calf",
+    "ankle",
+    "leg-length",
+    "shoulder-to-crotch"
+  ],
+  "train_photo_count": 6134,
+  "train_subject_count": 2018,
+  "testA_photo_count": 1684,
+  "testA_subject_count": 87,
+  "testB_photo_count": 1160,
+  "testB_subject_count": 400,
+  "val_metrics": {
+    "height": {
+      "mae_cm": 0.957,
+      "rmse_cm": 1.192,
+      "mape_pct": 0.555,
+      "p90_err_cm": 1.945
+    },
+    "shoulder-breadth": {
+      "mae_cm": 0.675,
+      "rmse_cm": 0.872,
+      "mape_pct": 1.884,
+      "p90_err_cm": 1.387
+    },
+    "chest": {
+      "mae_cm": 2.208,
+      "rmse_cm": 3.029,
+      "mape_pct": 2.163,
+      "p90_err_cm": 4.533
+    },
+    "waist": {
+      "mae_cm": 2.391,
+      "rmse_cm": 3.308,
+      "mape_pct": 2.645,
+      "p90_err_cm": 5.119
+    },
+    "hip": {
+      "mae_cm": 1.8,
+      "rmse_cm": 2.484,
+      "mape_pct": 1.718,
+      "p90_err_cm": 3.893
+    },
+    "arm-length": {
+      "mae_cm": 0.802,
+      "rmse_cm": 1.064,
+      "mape_pct": 1.608,
+      "p90_err_cm": 1.768
+    },
+    "bicep": {
+      "mae_cm": 1.245,
+      "rmse_cm": 1.581,
+      "mape_pct": 4.069,
+      "p90_err_cm": 2.595
+    },
+    "forearm": {
+      "mae_cm": 0.819,
+      "rmse_cm": 1.019,
+      "mape_pct": 3.106,
+      "p90_err_cm": 1.557
+    },
+    "wrist": {
+      "mae_cm": 0.5,
+      "rmse_cm": 0.636,
+      "mape_pct": 3.041,
+      "p90_err_cm": 1.018
+    },
+    "thigh": {
+      "mae_cm": 1.639,
+      "rmse_cm": 2.161,
+      "mape_pct": 3.004,
+      "p90_err_cm": 3.356
+    },
+    "calf": {
+      "mae_cm": 0.807,
+      "rmse_cm": 1.065,
+      "mape_pct": 2.168,
+      "p90_err_cm": 1.572
+    },
+    "ankle": {
+      "mae_cm": 0.522,
+      "rmse_cm": 0.694,
+      "mape_pct": 2.195,
+      "p90_err_cm": 1.084
+    },
+    "leg-length": {
+      "mae_cm": 1.254,
+      "rmse_cm": 1.605,
+      "mape_pct": 1.591,
+      "p90_err_cm": 2.778
+    },
+    "shoulder-to-crotch": {
+      "mae_cm": 1.112,
+      "rmse_cm": 1.417,
+      "mape_pct": 1.711,
+      "p90_err_cm": 2.334
+    }
+  },
+  "testA_photo_metrics": {
+    "height": {
+      "mae_cm": 0.984,
+      "rmse_cm": 1.612,
+      "mape_pct": 0.571,
+      "p90_err_cm": 2.027
+    },
+    "shoulder-breadth": {
+      "mae_cm": 0.756,
+      "rmse_cm": 0.939,
+      "mape_pct": 2.136,
+      "p90_err_cm": 1.542
+    },
+    "chest": {
+      "mae_cm": 2.494,
+      "rmse_cm": 3.253,
+      "mape_pct": 2.514,
+      "p90_err_cm": 5.166
+    },
+    "waist": {
+      "mae_cm": 2.585,
+      "rmse_cm": 3.53,
+      "mape_pct": 3.063,
+      "p90_err_cm": 5.36
+    },
+    "hip": {
+      "mae_cm": 1.906,
+      "rmse_cm": 2.506,
+      "mape_pct": 1.926,
+      "p90_err_cm": 3.756
+    },
+    "arm-length": {
+      "mae_cm": 0.946,
+      "rmse_cm": 1.189,
+      "mape_pct": 1.919,
+      "p90_err_cm": 1.925
+    },
+    "bicep": {
+      "mae_cm": 1.326,
+      "rmse_cm": 1.716,
+      "mape_pct": 4.441,
+      "p90_err_cm": 2.887
+    },
+    "forearm": {
+      "mae_cm": 0.812,
+      "rmse_cm": 1.036,
+      "mape_pct": 3.116,
+      "p90_err_cm": 1.681
+    },
+    "wrist": {
+      "mae_cm": 0.498,
+      "rmse_cm": 0.607,
+      "mape_pct": 3.036,
+      "p90_err_cm": 0.969
+    },
+    "thigh": {
+      "mae_cm": 1.626,
+      "rmse_cm": 2.094,
+      "mape_pct": 3.001,
+      "p90_err_cm": 3.269
+    },
+    "calf": {
+      "mae_cm": 0.845,
+      "rmse_cm": 1.064,
+      "mape_pct": 2.3,
+      "p90_err_cm": 1.719
+    },
+    "ankle": {
+      "mae_cm": 0.588,
+      "rmse_cm": 0.749,
+      "mape_pct": 2.494,
+      "p90_err_cm": 1.252
+    },
+    "leg-length": {
+      "mae_cm": 1.297,
+      "rmse_cm": 1.734,
+      "mape_pct": 1.632,
+      "p90_err_cm": 3.031
+    },
+    "shoulder-to-crotch": {
+      "mae_cm": 1.173,
+      "rmse_cm": 1.583,
+      "mape_pct": 1.811,
+      "p90_err_cm": 2.611
+    }
+  },
+  "testB_photo_metrics": {
+    "height": {
+      "mae_cm": 1.6,
+      "rmse_cm": 3.13,
+      "mape_pct": 0.938,
+      "p90_err_cm": 3.094
+    },
+    "shoulder-breadth": {
+      "mae_cm": 0.978,
+      "rmse_cm": 1.287,
+      "mape_pct": 2.793,
+      "p90_err_cm": 2.086
+    },
+    "chest": {
+      "mae_cm": 3.534,
+      "rmse_cm": 4.956,
+      "mape_pct": 3.502,
+      "p90_err_cm": 7.481
+    },
+    "waist": {
+      "mae_cm": 3.967,
+      "rmse_cm": 5.733,
+      "mape_pct": 4.575,
+      "p90_err_cm": 8.744
+    },
+    "hip": {
+      "mae_cm": 3.065,
+      "rmse_cm": 4.256,
+      "mape_pct": 2.929,
+      "p90_err_cm": 6.458
+    },
+    "arm-length": {
+      "mae_cm": 0.995,
+      "rmse_cm": 1.422,
+      "mape_pct": 2.035,
+      "p90_err_cm": 1.944
+    },
+    "bicep": {
+      "mae_cm": 1.497,
+      "rmse_cm": 1.978,
+      "mape_pct": 4.937,
+      "p90_err_cm": 3.137
+    },
+    "forearm": {
+      "mae_cm": 0.964,
+      "rmse_cm": 1.257,
+      "mape_pct": 3.706,
+      "p90_err_cm": 1.939
+    },
+    "wrist": {
+      "mae_cm": 0.62,
+      "rmse_cm": 0.809,
+      "mape_pct": 3.747,
+      "p90_err_cm": 1.267
+    },
+    "thigh": {
+      "mae_cm": 2.136,
+      "rmse_cm": 2.907,
+      "mape_pct": 3.879,
+      "p90_err_cm": 4.813
+    },
+    "calf": {
+      "mae_cm": 1.196,
+      "rmse_cm": 1.676,
+      "mape_pct": 3.199,
+      "p90_err_cm": 2.618
+    },
+    "ankle": {
+      "mae_cm": 0.808,
+      "rmse_cm": 1.089,
+      "mape_pct": 3.369,
+      "p90_err_cm": 1.696
+    },
+    "leg-length": {
+      "mae_cm": 1.507,
+      "rmse_cm": 2.185,
+      "mape_pct": 1.947,
+      "p90_err_cm": 2.918
+    },
+    "shoulder-to-crotch": {
+      "mae_cm": 1.419,
+      "rmse_cm": 2.044,
+      "mape_pct": 2.243,
+      "p90_err_cm": 2.917
+    }
+  },
+  "testA_subject_metrics": {
+    "height": {
+      "mae_cm": 1.089,
+      "rmse_cm": 2.055,
+      "mape_pct": 0.634,
+      "p90_err_cm": 1.993
+    },
+    "shoulder-breadth": {
+      "mae_cm": 0.675,
+      "rmse_cm": 0.823,
+      "mape_pct": 1.902,
+      "p90_err_cm": 1.395
+    },
+    "chest": {
+      "mae_cm": 2.139,
+      "rmse_cm": 2.822,
+      "mape_pct": 2.151,
+      "p90_err_cm": 4.625
+    },
+    "waist": {
+      "mae_cm": 2.101,
+      "rmse_cm": 2.964,
+      "mape_pct": 2.486,
+      "p90_err_cm": 4.972
+    },
+    "hip": {
+      "mae_cm": 1.695,
+      "rmse_cm": 2.196,
+      "mape_pct": 1.711,
+      "p90_err_cm": 3.299
+    },
+    "arm-length": {
+      "mae_cm": 0.898,
+      "rmse_cm": 1.139,
+      "mape_pct": 1.824,
+      "p90_err_cm": 1.742
+    },
+    "bicep": {
+      "mae_cm": 1.215,
+      "rmse_cm": 1.555,
+      "mape_pct": 4.11,
+      "p90_err_cm": 2.515
+    },
+    "forearm": {
+      "mae_cm": 0.748,
+      "rmse_cm": 0.93,
+      "mape_pct": 2.872,
+      "p90_err_cm": 1.439
+    },
+    "wrist": {
+      "mae_cm": 0.484,
+      "rmse_cm": 0.586,
+      "mape_pct": 2.969,
+      "p90_err_cm": 0.946
+    },
+    "thigh": {
+      "mae_cm": 1.488,
+      "rmse_cm": 1.847,
+      "mape_pct": 2.752,
+      "p90_err_cm": 2.822
+    },
+    "calf": {
+      "mae_cm": 0.76,
+      "rmse_cm": 0.917,
+      "mape_pct": 2.102,
+      "p90_err_cm": 1.504
+    },
+    "ankle": {
+      "mae_cm": 0.542,
+      "rmse_cm": 0.68,
+      "mape_pct": 2.323,
+      "p90_err_cm": 1.13
+    },
+    "leg-length": {
+      "mae_cm": 1.277,
+      "rmse_cm": 1.731,
+      "mape_pct": 1.605,
+      "p90_err_cm": 2.775
+    },
+    "shoulder-to-crotch": {
+      "mae_cm": 1.12,
+      "rmse_cm": 1.654,
+      "mape_pct": 1.734,
+      "p90_err_cm": 2.483
+    }
+  },
+  "testB_subject_metrics": {
+    "height": {
+      "mae_cm": 1.652,
+      "rmse_cm": 3.27,
+      "mape_pct": 0.967,
+      "p90_err_cm": 3.109
+    },
+    "shoulder-breadth": {
+      "mae_cm": 0.866,
+      "rmse_cm": 1.138,
+      "mape_pct": 2.475,
+      "p90_err_cm": 1.809
+    },
+    "chest": {
+      "mae_cm": 2.813,
+      "rmse_cm": 3.957,
+      "mape_pct": 2.757,
+      "p90_err_cm": 5.585
+    },
+    "waist": {
+      "mae_cm": 3.063,
+      "rmse_cm": 4.277,
+      "mape_pct": 3.561,
+      "p90_err_cm": 6.11
+    },
+    "hip": {
+      "mae_cm": 2.528,
+      "rmse_cm": 3.531,
+      "mape_pct": 2.408,
+      "p90_err_cm": 5.303
+    },
+    "arm-length": {
+      "mae_cm": 0.982,
+      "rmse_cm": 1.431,
+      "mape_pct": 2.006,
+      "p90_err_cm": 1.877
+    },
+    "bicep": {
+      "mae_cm": 1.34,
+      "rmse_cm": 1.803,
+      "mape_pct": 4.386,
+      "p90_err_cm": 2.745
+    },
+    "forearm": {
+      "mae_cm": 0.848,
+      "rmse_cm": 1.113,
+      "mape_pct": 3.254,
+      "p90_err_cm": 1.705
+    },
+    "wrist": {
+      "mae_cm": 0.574,
+      "rmse_cm": 0.758,
+      "mape_pct": 3.463,
+      "p90_err_cm": 1.153
+    },
+    "thigh": {
+      "mae_cm": 1.81,
+      "rmse_cm": 2.533,
+      "mape_pct": 3.256,
+      "p90_err_cm": 3.929
+    },
+    "calf": {
+      "mae_cm": 1.054,
+      "rmse_cm": 1.47,
+      "mape_pct": 2.809,
+      "p90_err_cm": 2.206
+    },
+    "ankle": {
+      "mae_cm": 0.724,
+      "rmse_cm": 0.97,
+      "mape_pct": 3.011,
+      "p90_err_cm": 1.49
+    },
+    "leg-length": {
+      "mae_cm": 1.447,
+      "rmse_cm": 2.171,
+      "mape_pct": 1.869,
+      "p90_err_cm": 2.945
+    },
+    "shoulder-to-crotch": {
+      "mae_cm": 1.365,
+      "rmse_cm": 2.006,
+      "mape_pct": 2.155,
+      "p90_err_cm": 2.754
+    }
+  },
+  "testB_subgroups": {
+    "BMI < 22": {
+      "count": 338,
+      "chest_mae_cm": 2.996,
+      "waist_mae_cm": 3.8,
+      "hip_mae_cm": 2.427
+    },
+    "BMI 22 - 28": {
+      "count": 558,
+      "chest_mae_cm": 3.275,
+      "waist_mae_cm": 3.489,
+      "hip_mae_cm": 2.605
+    },
+    "BMI > 28": {
+      "count": 264,
+      "chest_mae_cm": 4.772,
+      "waist_mae_cm": 5.192,
+      "hip_mae_cm": 4.853
+    },
+    "Female": {
+      "count": 687,
+      "chest_mae_cm": 3.527,
+      "waist_mae_cm": 3.929,
+      "hip_mae_cm": 3.062
+    },
+    "Male": {
+      "count": 473,
+      "chest_mae_cm": 3.544,
+      "waist_mae_cm": 4.023,
+      "hip_mae_cm": 3.069
+    }
+  }
+}

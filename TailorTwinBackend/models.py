@@ -38,3 +38,23 @@ class FabricRequest(BaseModel):
     hip: float = Field(gt=0)
 
     fabric_width: float = Field(default=150, gt=0)
+
+
+class OrderStatusUpdateRequest(BaseModel):
+    tailor_id: str
+    status: str
+    delivery_status: str = ""
+    notes: str = ""
+
+
+class FabricInventoryPayload(BaseModel):
+    tailor_id: str
+    fabric_name: str
+    fabric_type: str = ""
+    color: str = ""
+    shade: str = ""
+    material: str = ""
+    price_per_metre: float = Field(default=0, ge=0)
+    available_quantity: float = Field(default=0, ge=0)
+    low_stock_threshold: float = Field(default=3.0, ge=0)
+    supplier: str = ""

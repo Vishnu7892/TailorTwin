@@ -1,9 +1,15 @@
 # Python cache
 __pycache__/
 *.pyc
+ml_bodym/__pycache__/
+routes/__pycache__/
 
-# Virtual environment
+# Virtual environments
 venv/
+.venv/
+
+# Raw downloaded Amazon BodyM dataset (regenerate via python ml_bodym/download_bodym.py)
+ml_bodym/data/
 
 # Firebase private key
 firebase_key.json
