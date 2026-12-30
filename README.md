@@ -15,6 +15,7 @@ TailorTwin is a Kotlin Android application paired with a Python FastAPI + ML bac
 - `firestore.rules` — Role-scoped and participant-only Cloud Firestore security rules
 - `SETUP_GUIDE.md` — Firebase Console, Android Studio, and FastAPI backend instructions
 - [TailorTwinReport.pdf](TailorTwinReport.pdf) — Complete TailorTwin Project Report (VTU / DSATM)
+- [tailortwin_research_paper.pdf](tailortwin_research_paper.pdf) — IEEE-format TailorTwin Research Paper ("TailorTwin: An AI-Assisted Mobile Application for Anthropometric Measurement and Digital Tailoring Management")
 
 ## Quick Start
 1. **Android Studio:** Open this repository root in Android Studio, ensure `app/google-services.json` is configured for your Firebase project, and build/run `:app:assembleDebug` (or download the prebuilt `TailorTwin.apk` from GitHub Releases `v1.0.0`).
